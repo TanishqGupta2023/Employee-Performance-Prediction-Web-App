@@ -1,0 +1,89 @@
+{% extends "employee_app/base.html" %}
+{% load static %}
+
+{% block content %}
+<main class="flex-grow-1 container my-4">
+
+  <h3 class="text-center text-primary fw-bold mb-4">
+    <i class="bi bi-person-plus-fill me-2"></i> Add New Employee
+  </h3>
+
+  {% comment %} <!-- Optional Bootstrap alert fallback (in case JS is disabled) -->
+  {% if messages %}
+    <div class="container mb-3">
+      {% for message in messages %}
+        <div class="alert alert-success alert-dismissible fade show rounded-3 shadow-sm" role="alert">
+          <i class="bi bi-check-circle-fill me-2"></i> {{ message }}
+          <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+      {% endfor %}
+    </div>
+  {% endif %} {% endcomment %}
+
+  <!-- Employee Form Card -->
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <div class="card shadow rounded-4">
+        <div class="card-body px-4 py-4">
+
+          <form method="POST" novalidate>
+            {% csrf_token %}
+
+            <div class="mb-3">
+              <label for="id_name" class="form-label fw-semibold">Full Name</label>
+              <input type="text" name="name" id="id_name" class="form-control rounded-pill" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="id_department" class="form-label fw-semibold">Department</label>
+              <select name="department" id="id_department" class="form-select rounded-pill" required>
+                <option value="">Select Department</option>
+                <option value="Sales">Sales</option>
+                <option value="HR">HR</option>
+                <option value="IT">IT</option>
+                <option value="Finance">Finance</option>
+                <option value="Operations">Operations</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label for="id_email" class="form-label fw-semibold">Email</label>
+              <input type="email" name="email" id="id_email"
+                     class="form-control rounded-pill {% if form.email.errors %}is-invalid{% endif %}"
+                     value="{{ form.email.value|default_if_none:'' }}" required>
+              {% if form.email.errors %}
+              <div class="invalid-feedback d-block">
+                {% for error in form.email.errors %}
+                  {{ error }}
+                {% endfor %}
+              </div>
+              {% endif %}
+            </div>
+
+            <div class="mb-4">
+              <label for="id_phoneno" class="form-label fw-semibold">Phone Number</label>
+              <input type="text" name="phoneno" id="id_phoneno"
+                     class="form-control rounded-pill {% if form.phoneno.errors %}is-invalid{% endif %}"
+                     value="{{ form.phoneno.value|default_if_none:'' }}" required>
+              {% if form.phoneno.errors %}
+              <div class="invalid-feedback d-block">
+                {% for error in form.phoneno.errors %}
+                  {{ error }}
+                {% endfor %}
+              </div>
+              {% endif %}
+            </div>
+
+            <div class="d-grid">
+              <button type="submit" class="btn btn-success rounded-pill fw-semibold">
+                <i class="bi bi-plus-circle me-1"></i> Add Employee
+              </button>
+            </div>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+{% endblock %}

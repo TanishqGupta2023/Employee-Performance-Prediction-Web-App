@@ -1,0 +1,2301 @@
+EmployeeID,Age,Gender,Department,EducationLevel,YearsAtCompany,NumProjects,MonthlyIncome,TrainingHours,AbsenteeismDays,SatisfactionScore,PerformanceRating
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+100,58,Male,IT,High School,11,5,88154,11,4,1.6,Average
+EmployeeID,Age,Gender,Department,EducationLevel,YearsAtCompany,NumProjects,MonthlyIncome,TrainingHours,AbsenteeismDays,SatisfactionScore,PerformanceRating
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+EmployeeID,Age,Gender,Department,EducationLevel,YearsAtCompany,NumProjects,MonthlyIncome,TrainingHours,AbsenteeismDays,SatisfactionScore,PerformanceRating
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average
+EmployeeID,Age,Gender,Department,EducationLevel,YearsAtCompany,NumProjects,MonthlyIncome,TrainingHours,AbsenteeismDays,SatisfactionScore,PerformanceRating
+1,28,Female,Operations,High School,10,5,71977,44,12,2.9,Average
+2,26,Female,Operations,PhD,1,10,65695,49,7,1.8,Average
+3,35,Male,IT,Masters,10,8,65878,19,5,1.6,Low
+4,46,Female,Sales,PhD,9,4,71718,44,8,5.0,Average
+5,22,Male,HR,PhD,14,8,76208,11,12,2.4,High
+6,26,Female,HR,Bachelors,7,4,41046,5,19,3.1,Low
+7,53,Male,HR,PhD,9,1,47840,7,6,4.5,Low
+8,27,Female,HR,Bachelors,13,4,52582,15,0,3.4,High
+9,23,Female,IT,Masters,4,7,60990,31,0,4.9,Average
+10,57,Male,HR,PhD,12,4,46990,19,16,4.9,High
+11,42,Male,Sales,Bachelors,2,1,98457,30,17,1.6,Average
+12,55,Female,Operations,High School,3,3,45623,18,9,3.6,Low
+13,46,Female,Operations,Masters,2,2,71810,6,20,3.5,Low
+14,22,Female,IT,High School,14,7,74966,46,3,1.5,Average
+15,42,Female,IT,Bachelors,5,7,90430,11,2,2.1,Average
+16,41,Female,HR,Bachelors,12,10,77314,18,1,2.8,Average
+17,44,Female,Finance,PhD,2,6,73121,43,8,2.1,Average
+18,29,Male,HR,Masters,15,7,69992,42,1,4.1,Average
+19,28,Female,Sales,Bachelors,8,10,59520,0,14,5.0,High
+20,51,Female,IT,Masters,9,4,85218,2,9,2.3,High
+21,59,Female,IT,Masters,13,8,61141,12,3,1.4,High
+22,27,Male,Operations,High School,8,3,34881,38,15,2.1,Average
+23,45,Male,HR,Bachelors,0,4,66555,33,4,1.3,Low
+24,50,Female,Operations,Masters,11,8,79621,10,6,4.6,High
+25,52,Male,HR,PhD,7,3,63107,46,8,4.6,Average
+26,43,Female,Operations,High School,11,10,40739,41,2,3.3,Low
+27,57,Female,Operations,PhD,12,1,31885,34,14,4.0,Average
+28,38,Male,Finance,PhD,1,3,87056,49,17,4.1,Average
+29,34,Male,IT,Bachelors,2,6,25250,4,3,2.7,Average
+30,45,Male,Finance,Bachelors,2,6,26560,33,19,3.1,Average
+31,53,Male,Operations,High School,2,6,66260,32,8,4.7,Average
+32,43,Female,IT,Bachelors,11,4,79885,44,0,3.2,High
+33,40,Female,IT,Masters,4,4,79382,41,10,2.0,Average
+34,60,Male,HR,PhD,12,9,30404,36,20,3.3,Low
+35,50,Female,HR,Masters,5,9,95640,9,9,2.0,Low
+36,29,Male,IT,High School,9,5,64815,13,0,3.5,High
+37,38,Female,IT,Masters,8,9,63734,35,4,4.6,High
+38,34,Male,Operations,Bachelors,5,2,72765,45,19,2.3,Low
+39,28,Female,Operations,Bachelors,8,6,87786,3,19,3.0,Average
+40,48,Male,Finance,Bachelors,10,2,95741,21,20,3.1,Average
+41,47,Male,Finance,PhD,14,5,51495,17,4,1.1,High
+42,59,Female,Operations,Bachelors,0,9,98126,41,2,4.3,High
+43,25,Male,HR,PhD,14,1,55489,19,17,4.7,Low
+44,41,Male,HR,High School,3,7,28439,49,13,1.1,High
+45,33,Male,HR,Masters,7,4,45236,2,2,4.0,High
+46,56,Female,IT,PhD,15,7,58919,31,19,2.1,High
+47,51,Female,Finance,Masters,3,10,63164,36,10,4.3,High
+48,25,Female,Finance,PhD,13,3,51435,32,8,3.0,Low
+49,41,Female,Sales,Masters,7,3,44127,12,13,2.5,Average
+50,36,Female,Sales,PhD,1,2,30907,18,4,1.3,High
+51,47,Female,Sales,High School,15,10,32374,45,8,2.0,High
+52,32,Female,Finance,Masters,4,5,89461,26,20,3.3,Average
+53,44,Female,HR,PhD,3,6,65482,0,0,3.8,Low
+54,35,Male,Sales,PhD,14,10,25373,12,19,1.2,Average
+55,38,Male,IT,PhD,0,3,27676,10,16,3.7,Low
+56,45,Female,Operations,PhD,5,8,80731,48,20,2.0,Low
+57,41,Female,Finance,Masters,12,10,57382,27,19,1.9,Low
+58,42,Female,HR,Masters,0,1,44857,33,6,4.6,High
+59,58,Male,Operations,Bachelors,15,7,93962,43,18,3.5,High
+60,40,Female,HR,PhD,4,2,51244,20,9,4.9,High
+61,42,Male,HR,Masters,6,1,92526,42,7,1.0,Low
+62,54,Female,IT,PhD,12,5,74269,45,8,1.5,High
+63,23,Male,IT,PhD,8,7,45117,35,2,1.3,High
+64,30,Male,IT,High School,1,10,53250,32,10,1.2,High
+65,58,Female,Finance,Bachelors,0,9,31183,36,0,2.1,Average
+66,55,Female,Sales,Bachelors,15,10,44714,23,13,1.8,Average
+67,48,Female,HR,Bachelors,3,2,57620,46,5,3.5,High
+68,37,Male,Sales,Masters,13,7,62650,26,3,3.7,Average
+69,44,Male,IT,Bachelors,2,3,87039,48,19,4.3,Average
+70,46,Male,IT,Bachelors,2,5,43010,35,18,2.6,Low
+71,50,Male,Sales,High School,10,1,87518,4,5,1.0,Average
+72,51,Female,IT,Masters,6,4,65201,34,14,3.9,High
+73,51,Male,Finance,Masters,5,7,72336,18,14,4.9,Average
+74,52,Male,Operations,High School,1,4,61872,4,16,3.1,Average
+75,50,Female,HR,High School,15,6,33574,20,6,4.4,Average
+76,29,Female,IT,PhD,7,5,94164,5,1,4.3,Low
+77,40,Female,Operations,High School,4,3,91655,16,9,4.6,High
+78,51,Female,Finance,Masters,5,10,58090,27,18,2.6,Average
+79,45,Male,IT,Bachelors,5,9,93264,23,12,2.2,High
+80,55,Female,Finance,High School,4,10,42471,27,4,3.4,Average
+81,39,Male,Finance,PhD,3,5,88269,25,19,1.9,Average
+82,40,Female,Sales,High School,13,6,98848,12,7,2.4,High
+83,30,Female,Operations,PhD,1,7,36139,6,5,3.3,High
+84,48,Male,IT,Masters,6,2,91436,11,4,2.4,High
+85,38,Male,Finance,PhD,10,8,58184,7,9,1.0,Average
+86,50,Female,Sales,High School,1,2,86427,9,14,3.5,High
+87,36,Female,Sales,PhD,2,3,34476,5,6,2.2,Average
+88,46,Male,Sales,Masters,13,7,47088,43,3,4.3,High
+89,26,Female,IT,Bachelors,0,7,85570,0,11,2.7,Average
+90,40,Male,HR,Bachelors,10,9,63408,1,20,3.6,High
+91,30,Female,Sales,PhD,14,3,90812,10,12,3.1,Low
+92,55,Male,Sales,Masters,1,1,54098,40,1,2.0,Average
+93,25,Female,Operations,High School,10,5,28029,42,7,4.3,Average
+94,25,Female,Sales,Masters,12,1,53613,39,6,1.3,High
+95,42,Female,HR,High School,5,7,46549,30,17,3.8,High
+96,33,Female,Sales,High School,9,7,41771,4,10,2.0,High
+97,56,Male,HR,Bachelors,5,1,96202,0,18,2.6,Low
+98,30,Male,HR,PhD,4,3,99408,23,3,1.9,High
+99,48,Male,Sales,Masters,10,2,72365,31,19,2.4,Average

@@ -1,0 +1,27 @@
+{% extends 'employee_app/base.html' %}
+{% block content %}
+<h3 class="text-center text-dark fw-bold mb-4">
+      <i class="bi bi-folder2-open me-2"></i> Employee Records
+    </h3>
+{% if employees %}
+<div class="row">
+  {% for emp in employees %}
+    <div class="col-md-4 mb-4">
+      <div class="card shadow employee-card bg-white border-0 rounded">
+        <div class="card-body">
+          <h5 class="card-title">{{ emp.name }}</h5>
+          <p class="card-text">
+            <i class="bi bi-envelope-fill"></i> {{ emp.email }}<br>
+            <i class="bi bi-telephone-fill"></i> {{ emp.phoneno }}<br>
+            <i class="bi bi-building"></i> {{ emp.department }}<br>
+          </p>
+        </div>
+      </div>
+    </div>
+  {% endfor %}
+</div>
+{% else %}
+  <p>No employee records found.</p>
+{% endif %}
+
+{% endblock %}

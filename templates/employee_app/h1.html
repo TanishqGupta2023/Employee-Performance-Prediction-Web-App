@@ -1,0 +1,94 @@
+{% extends "employee_app/base.html" %}
+{% load static %}
+{% block content %}
+
+<style>
+  .hero {
+    background: linear-gradient(to right, #d4fc79, #96e6a1);
+    padding: 100px 20px 60px;
+    text-align: center;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+
+  .hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #2c3e50;
+  }
+
+  .hero p {
+    font-size: 1.25rem;
+    color: #34495e;
+    margin-top: 15px;
+  }
+
+  .feature-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #ffffff;
+    border-radius: 15px;
+  }
+
+  .feature-card:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  html, body {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+  }
+
+  body::-webkit-scrollbar {
+    display: none;
+  }
+
+  body {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+</style>
+
+<!-- 🟢 HERO SECTION -->
+<section class="hero">
+  <div class="container">
+    <h1 class="display-4 fw-bold">
+      👋 Welcome to <span class="text-primary">Work Track</span>
+    </h1>
+    <p class="lead mt-3">
+      Your Efficient <strong>Employee Management</strong> &<br class="d-md-none">
+      <strong>Performance Prediction System</strong>
+    </p>
+    <a href="{% url 'register' %}" class="btn btn-success btn-lg rounded-pill mt-4 px-4">
+      Get Started
+    </a>
+  </div>
+</section>
+
+<!-- 🚀 FEATURES -->
+<div class="container text-center my-5">
+  <h2 class="text-center fw-bold mb-5">🔧 Key Features</h2>
+  <div class="row">
+    <div class="col-md-4 mb-4">
+      <div class="card feature-card shadow-sm p-4">
+        <h4 class="text-success">Employee Records</h4>
+        <p class="text-muted">Effortlessly manage all employee details in one place.</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="card feature-card shadow-sm p-4">
+        <h4 class="text-success">Performance Prediction</h4>
+        <p class="text-muted">Predict employee performance using smart ML algorithms.</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="card feature-card shadow-sm p-4">
+        <h4 class="text-success">Secure Login System</h4>
+        <p class="text-muted">Authentication, registration, and password validation included.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}

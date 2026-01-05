@@ -1,0 +1,129 @@
+body {
+  font-family: Arial;
+  background: #991313;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #333;
+  color:rgb(228, 63, 184);
+  padding: 1rem;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+main {
+  padding: 2rem;
+}
+
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+button {
+  background-color: #007BFF;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+}
+body {
+    font-family: Arial;
+    background: #f2f2f2;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-box {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+input {
+    margin: 10px 0;
+    padding: 8px;
+    width: 80%;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    background: #008cba;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #005f73;
+}
+
+.message {
+    color: red;
+}
+   body {
+            background: linear-gradient(to right, #d4fc79, #96e6a1);
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            margin-top: 50px;
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .result-box {
+            margin-top: 30px;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: #d0f0ff;
+        }
+        h2 {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        .btn-primary {
+            width: 100px;
+        }
+        
+  html, body {
+    height: 100%;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+  }
+  .footer {
+    margin-top: auto;
+  }
+  html, body {
+    overflow: hidden; 
+  }

@@ -1,0 +1,59 @@
+{% extends "employee_app/base.html" %}
+{% block content %}
+
+<style>
+  .card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    border-radius: 1.2rem;
+  }
+
+  .login-container {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+</style>
+
+<div class="container login-container">
+  <div class="col-md-5">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h3 class="text-center mb-4 text-primary fw-bold">Create Your Account</h3>
+        <form method="POST">
+          {% csrf_token %}
+
+          <div class="mb-3">
+            <label class="form-label">Username</label>
+            <input type="text" name="username" class="form-control rounded-pill" placeholder="Enter username" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" name="email" class="form-control rounded-pill" placeholder="Enter email" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Password</label>
+            <input type="password" name="password" class="form-control rounded-pill" placeholder="Enter password" required>
+          </div>
+
+          <div class="d-grid">
+            <button type="submit" class="btn btn-primary w-100 rounded-pill">
+              <i class="bi bi-person-plus-fill me-1"></i> Register
+            </button>
+          </div>
+<div class="text-center mt-3">
+  <p class="text-muted">
+    Already have an account? 
+    <a href="{% url 'login' %}" class="text-primary fw-semibold">Login</a>
+  </p>
+</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}

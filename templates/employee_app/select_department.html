@@ -1,0 +1,34 @@
+{% extends 'employee_app/base.html' %}
+{% block content %}
+<div class="container mt-5">
+  <h3>Select Department</h3>
+  <form method="get">
+    <div class="mb-3">
+      <label for="department" class="form-label">Choose a Department:</label>
+     <select name="department" id="department" class="form-select">
+  <option value="">-- Select Department --</option>
+  <option value="Sales" {% if selected_dept == "Sales" %}selected{% endif %}>Sales</option>
+  <option value="HR" {% if selected_dept == "HR" %}selected{% endif %}>HR</option>
+  <option value="IT" {% if selected_dept == "IT" %}selected{% endif %}>IT</option>
+  <option value="Finance" {% if selected_dept == "Finance" %}selected{% endif %}>Finance</option>
+  <option value="Operations" {% if selected_dept == "Operations" %}selected{% endif %}>Operations</option>
+</select>
+
+
+    </div>
+    <button type="submit" class="btn btn-primary">View Employees</button>
+  </form>
+
+  {% if employees %}
+    <hr>
+    <h4 class="mt-4">Employees in {{ selected_dept }}</h4>
+    <ul class="list-group">
+      {% for emp in employees %}
+        <li class="list-group-item">{{ emp.name }} — {{ emp.email }}</li>
+      {% endfor %}
+    </ul>
+  {% elif selected_dept %}
+    <p class="mt-4 text-danger">No employees found in {{ selected_dept }} department.</p>
+  {% endif %}
+</div>
+{% endblock %}

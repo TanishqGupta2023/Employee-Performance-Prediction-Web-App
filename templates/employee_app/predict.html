@@ -1,0 +1,144 @@
+{% extends "employee_app/base.html" %}
+{% block content %}
+
+<div class="container mt-5">
+  <h3 class="text-center text-info fw-bold mb-4">
+    <i class="bi bi-graph-up-arrow me-2"></i> Predict Employee Performance
+  </h3>
+
+  <div class="row justify-content-center">
+    <div class="col-md-8">
+      <div class="card shadow rounded-4">
+        <div class="card-body px-4">
+          <form method="POST" novalidate>
+            {% csrf_token %}
+
+            <!-- Age -->
+            <div class="mb-3">
+              <label class="form-label">Age</label>
+              <input type="number" name="age" class="form-control rounded-pill {% if form.age.errors %}is-invalid{% endif %}" required value="{{ form.age.value|default_if_none:'' }}">
+              {% if form.age.errors %}
+                <div class="invalid-feedback d-block">{{ form.age.errors.0 }}</div>
+              {% endif %}
+            </div>
+
+            <!-- Gender -->
+            <div class="mb-3">
+              <label class="form-label">Gender</label>
+              <select name="gender" class="form-select rounded-pill {% if form.gender.errors %}is-invalid{% endif %}" required>
+                <option value="">Select Gender</option>
+                <option value="Male" {% if form.gender.value == 'Male' %}selected{% endif %}>Male</option>
+                <option value="Female" {% if form.gender.value == 'Female' %}selected{% endif %}>Female</option>
+              </select>
+              {% if form.gender.errors %}
+                <div class="invalid-feedback d-block">{{ form.gender.errors.0 }}</div>
+              {% endif %}
+            </div>
+
+            <!-- Department -->
+            <div class="mb-3">
+              <label class="form-label">Department</label>
+              <select name="department" class="form-select rounded-pill {% if form.department.errors %}is-invalid{% endif %}" required>
+                <option value="">Select Department</option>
+                {% for choice in form.department.field.choices %}
+                  <option value="{{ choice.0 }}" {% if form.department.value == choice.0 %}selected{% endif %}>{{ choice.1 }}</option>
+                {% endfor %}
+              </select>
+              {% if form.department.errors %}
+                <div class="invalid-feedback d-block">{{ form.department.errors.0 }}</div>
+              {% endif %}
+            </div>
+
+            <!-- Education Level -->
+            <div class="mb-3">
+              <label class="form-label">Education Level</label>
+              <select name="education_level" class="form-select rounded-pill {% if form.education_level.errors %}is-invalid{% endif %}" required>
+                <option value="">Select Education Level</option>
+                {% for choice in form.education_level.field.choices %}
+                  <option value="{{ choice.0 }}" {% if form.education_level.value == choice.0 %}selected{% endif %}>{{ choice.1 }}</option>
+                {% endfor %}
+              </select>
+              {% if form.education_level.errors %}
+                <div class="invalid-feedback d-block">{{ form.education_level.errors.0 }}</div>
+              {% endif %}
+            </div>
+
+            <!-- Years at Company -->
+            <div class="mb-3">
+              <label class="form-label">Years at Company</label>
+              <input type="number" name="years_at_company" class="form-control rounded-pill {% if form.years_at_company.errors %}is-invalid{% endif %}" required value="{{ form.years_at_company.value|default_if_none:'' }}">
+              {% if form.years_at_company.errors %}
+                <div class="invalid-feedback d-block">{{ form.years_at_company.errors.0 }}</div>
+              {% endif %}
+            </div>
+
+            <!-- Number of Projects -->
+            <div class="mb-3">
+              <label class="form-label">Number of Projects</label>
+              <input type="number" name="num_projects" class="form-control rounded-pill {% if form.num_projects.errors %}is-invalid{% endif %}" required value="{{ form.num_projects.value|default_if_none:'' }}">
+              {% if form.num_projects.errors %}
+                <div class="invalid-feedback d-block">{{ form.num_projects.errors.0 }}</div>
+              {% endif %}
+            </div>
+
+            <!-- Monthly Income -->
+            <div class="mb-3">
+              <label class="form-label">Monthly Income (₹)</label>
+              <input type="number" name="monthly_income" class="form-control rounded-pill {% if form.monthly_income.errors %}is-invalid{% endif %}" required value="{{ form.monthly_income.value|default_if_none:'' }}">
+              {% if form.monthly_income.errors %}
+                <div class="invalid-feedback d-block">{{ form.monthly_income.errors.0 }}</div>
+              {% endif %}
+            </div>
+
+            <!-- Training Hours -->
+            <div class="mb-3">
+              <label class="form-label">Training Hours</label>
+              <input type="number" name="training_hours" class="form-control rounded-pill {% if form.training_hours.errors %}is-invalid{% endif %}" required value="{{ form.training_hours.value|default_if_none:'' }}">
+              {% if form.training_hours.errors %}
+                <div class="invalid-feedback d-block">{{ form.training_hours.errors.0 }}</div>
+              {% endif %}
+            </div>
+
+            <!-- Absenteeism Days -->
+            <div class="mb-3">
+              <label class="form-label">Absenteeism Days</label>
+              <input type="number" name="absenteeism_days" class="form-control rounded-pill {% if form.absenteeism_days.errors %}is-invalid{% endif %}" required value="{{ form.absenteeism_days.value|default_if_none:'' }}">
+              {% if form.absenteeism_days.errors %}
+                <div class="invalid-feedback d-block">{{ form.absenteeism_days.errors.0 }}</div>
+              {% endif %}
+            </div>
+
+            <!-- Satisfaction Score -->
+            <div class="mb-4">
+              <label class="form-label">Satisfaction Score</label>
+              <input type="number" step="0.01" name="satisfaction_score" class="form-control rounded-pill {% if form.satisfaction_score.errors %}is-invalid{% endif %}" required value="{{ form.satisfaction_score.value|default_if_none:'' }}">
+              {% if form.satisfaction_score.errors %}
+                <div class="invalid-feedback d-block">{{ form.satisfaction_score.errors.0 }}</div>
+              {% endif %}
+            </div>
+
+            <!-- Submit -->
+            <div class="d-grid">
+              <button type="submit" class="btn btn-success rounded-pill">Predict Performance</button>
+            </div>
+          </form>
+
+          {% if label %}
+            <div class="alert alert-success mt-4 text-center fw-bold">
+              🎯 Predicted Performance Rating: <span class="text-dark">{{ label }}</span>
+            </div>
+          {% endif %}
+
+          {% if form.non_field_errors %}
+            <div class="alert alert-danger mt-3">
+              {{ form.non_field_errors }}
+            </div>
+          {% endif %}
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
